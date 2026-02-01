@@ -1,0 +1,176 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.stats {
+  display: flex;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+}
+
+.stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.statLabel {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.statValue {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--gold-primary);
+}
+
+.propertyList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.colorGroup {
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.colorGroupHeader {
+  padding: var(--space-sm) var(--space-md);
+  color: white;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.propertyRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm) var(--space-md);
+  border-top: 1px solid var(--glass-border);
+}
+
+.propertyInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  flex: 1;
+  min-width: 0;
+}
+
+.colorDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.propertyName {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.buildingStatus {
+  margin-left: auto;
+  margin-right: var(--space-sm);
+}
+
+.houses {
+  font-size: 0.75rem;
+  letter-spacing: -2px;
+}
+
+.hotel {
+  font-size: 0.85rem;
+}
+
+.mortgaged {
+  font-size: 0.65rem;
+  padding: 2px 6px;
+  background: rgba(231, 76, 60, 0.2);
+  color: var(--danger);
+  border-radius: var(--radius-sm);
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+}
+
+.actionBtn {
+  padding: 4px 8px;
+  font-size: 0.7rem;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.actionBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.actionBtn.build {
+  background: rgba(46, 204, 113, 0.2);
+  color: var(--success);
+  border: 1px solid var(--success);
+}
+
+.actionBtn.build:hover:not(:disabled) {
+  background: var(--success);
+  color: white;
+}
+
+.actionBtn.sell {
+  background: rgba(231, 76, 60, 0.2);
+  color: var(--danger);
+  border: 1px solid var(--danger);
+}
+
+.actionBtn.sell:hover:not(:disabled) {
+  background: var(--danger);
+  color: white;
+}
+
+.actionBtn.mortgage {
+  background: var(--bg-hover);
+  color: var(--text-secondary);
+  border: 1px solid var(--glass-border);
+}
+
+.actionBtn.mortgage:hover:not(:disabled) {
+  background: var(--bg-surface);
+  border-color: var(--gold-muted);
+}
+
+.noMonopolies {
+  text-align: center;
+  color: var(--text-muted);
+  padding: var(--space-lg);
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+}
+
+.otherProperties {
+  margin-top: var(--space-md);
+}
+
+.sectionTitle {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-sm);
+}

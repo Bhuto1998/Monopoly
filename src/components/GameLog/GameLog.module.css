@@ -1,0 +1,85 @@
+.container {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+}
+
+.title {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-sm);
+  flex-shrink: 0;
+}
+
+.entries {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.entry {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-xs);
+  animation: slideUp 0.2s ease;
+}
+
+.entry::before {
+  content: '•';
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.entry.money::before {
+  content: '💵';
+}
+
+.entry.property::before {
+  content: '🏠';
+}
+
+.entry.card::before {
+  content: '🎴';
+}
+
+.entry.jail::before {
+  content: '⛓️';
+}
+
+.entry.system::before {
+  content: '📢';
+}
+
+.entry.system {
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--gold-primary);
+}
+
+.message {
+  flex: 1;
+  line-height: 1.4;
+}
+
+.empty {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-style: italic;
+  text-align: center;
+  padding: var(--space-md);
+}

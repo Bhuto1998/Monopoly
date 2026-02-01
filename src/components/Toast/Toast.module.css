@@ -1,0 +1,119 @@
+.toastContainer {
+  position: fixed;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  pointer-events: none;
+}
+
+.toast {
+  background: var(--bg-elevated);
+  border: 2px solid var(--gold-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md) var(--space-xl);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 20px rgba(212, 175, 55, 0.3);
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  min-width: 300px;
+  max-width: 500px;
+  pointer-events: auto;
+}
+
+.icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.content {
+  flex: 1;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gold-primary);
+  margin-bottom: 2px;
+}
+
+.message {
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.playerName {
+  font-weight: 600;
+}
+
+/* Toast types */
+.toast.roll {
+  border-color: var(--info);
+}
+
+.toast.roll .title {
+  color: var(--info);
+}
+
+.toast.money {
+  border-color: var(--gold-primary);
+}
+
+.toast.property {
+  border-color: var(--success);
+}
+
+.toast.property .title {
+  color: var(--success);
+}
+
+.toast.jail {
+  border-color: var(--warning);
+}
+
+.toast.jail .title {
+  color: var(--warning);
+}
+
+.toast.card {
+  border-color: #9b59b6;
+}
+
+.toast.card .title {
+  color: #9b59b6;
+}
+
+.toast.danger {
+  border-color: var(--danger);
+}
+
+.toast.danger .title {
+  color: var(--danger);
+}
+
+.toast.system {
+  border-color: var(--gold-primary);
+  background: linear-gradient(135deg, var(--bg-elevated), rgba(212, 175, 55, 0.1));
+}
+
+/* Amount display */
+.amount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--gold-primary);
+  margin-left: auto;
+  padding-left: var(--space-md);
+}
+
+.amount.negative {
+  color: var(--danger);
+}
+
+.amount.positive {
+  color: var(--success);
+}

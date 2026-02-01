@@ -1,0 +1,294 @@
+.space {
+  background: var(--bg-surface);
+  border: 1px solid var(--gold-muted);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  overflow: hidden;
+}
+
+.space:hover {
+  border-color: var(--gold-primary);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+  z-index: 5;
+}
+
+/* Corner spaces */
+.corner {
+  background: var(--bg-elevated);
+}
+
+/* Color bar for properties */
+.colorBar {
+  height: 22%;
+  min-height: 12px;
+  width: 100%;
+}
+
+/* Space content */
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  text-align: center;
+  position: relative;
+}
+
+.name {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.15;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.price {
+  font-size: 0.65rem;
+  color: var(--gold-primary);
+  margin-top: 2px;
+  font-weight: 500;
+}
+
+/* Special spaces */
+.icon {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+/* Owner indicator */
+.ownerDot {
+  position: absolute;
+  bottom: 3px;
+  right: 3px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* House indicators */
+.houses {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  display: flex;
+  gap: 2px;
+}
+
+.house {
+  width: 8px;
+  height: 8px;
+  background: #228B22;
+  border-radius: 2px;
+}
+
+.hotel {
+  width: 10px;
+  height: 10px;
+  background: #e74c3c;
+  border-radius: 2px;
+}
+
+/* Mortgaged overlay */
+.mortgaged {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mortgagedText {
+  font-size: 0.55rem;
+  color: var(--danger);
+  font-weight: 700;
+  transform: rotate(-45deg);
+}
+
+/* Orientation classes */
+.bottom {
+  flex-direction: column;
+}
+
+.bottom .colorBar {
+  order: -1;
+}
+
+.left {
+  flex-direction: row;
+}
+
+.left .colorBar {
+  width: 22%;
+  min-width: 12px;
+  height: 100%;
+  order: 1;
+}
+
+.top {
+  flex-direction: column-reverse;
+}
+
+.right {
+  flex-direction: row-reverse;
+}
+
+.right .colorBar {
+  width: 22%;
+  min-width: 12px;
+  height: 100%;
+}
+
+/* GO space */
+.go .content {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), transparent);
+}
+
+.go .icon {
+  font-size: 2rem;
+}
+
+.go .name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--gold-primary);
+}
+
+/* Jail space */
+.jail {
+  position: relative;
+  background: var(--bg-elevated);
+}
+
+.jailWrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.jailVisiting {
+  grid-column: 1;
+  grid-row: 2;
+  background: var(--bg-hover);
+  border-top: 2px solid var(--gold-muted);
+  border-right: 2px solid var(--gold-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.55rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-align: center;
+  padding: 4px;
+  line-height: 1.2;
+}
+
+.jailCell {
+  grid-column: 2;
+  grid-row: 1;
+  background: #2a2a2a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 2px solid var(--gold-muted);
+  border-left: 2px solid var(--gold-muted);
+  gap: 4px;
+}
+
+.jailBars {
+  display: flex;
+  gap: 3px;
+}
+
+.bar {
+  width: 3px;
+  height: 24px;
+  background: #888;
+  border-radius: 1px;
+}
+
+.jailLabel {
+  font-size: 0.5rem;
+  color: var(--text-muted);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Free Parking */
+.freeparking .content {
+  background: linear-gradient(135deg, rgba(46, 204, 113, 0.1), transparent);
+}
+
+.freeparking .icon {
+  font-size: 2rem;
+}
+
+.freeparking .name {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* Go to Jail */
+.gotojail .content {
+  background: linear-gradient(135deg, rgba(231, 76, 60, 0.1), transparent);
+}
+
+.gotojail .icon {
+  font-size: 2rem;
+}
+
+.gotojail .name {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* Chance / Community Chest */
+.chance .icon,
+.communitychest .icon {
+  font-size: 1.8rem;
+}
+
+.chance .name,
+.communitychest .name {
+  font-size: 0.6rem;
+}
+
+/* Tax */
+.tax .icon {
+  color: var(--danger);
+  font-size: 1.6rem;
+}
+
+.tax .name {
+  font-size: 0.65rem;
+}
+
+/* Railroad */
+.railroad .icon {
+  font-size: 1.5rem;
+}
+
+.railroad .name {
+  font-size: 0.6rem;
+}
+
+/* Utility */
+.utility .icon {
+  font-size: 1.5rem;
+}
+
+.utility .name {
+  font-size: 0.6rem;
+}

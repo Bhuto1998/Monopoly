@@ -1,0 +1,33 @@
+.container {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-md);
+}
+
+.card {
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  max-width: 300px;
+}
+
+.card.chance {
+  background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+  color: white;
+}
+
+.card.communityChest {
+  background: linear-gradient(135deg, #74b9ff, #0984e3);
+  color: white;
+}
+
+.icon {
+  font-size: 3rem;
+  margin-bottom: var(--space-md);
+}
+
+.text {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  font-weight: 500;
+}

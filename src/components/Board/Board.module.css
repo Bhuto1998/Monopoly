@@ -1,0 +1,114 @@
+.boardContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md);
+}
+
+.board {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(9, 1fr) 1.5fr;
+  grid-template-rows: 1.5fr repeat(9, 1fr) 1.5fr;
+  gap: 1px;
+  background: var(--gold-muted);
+  border: 3px solid var(--gold-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg), 0 0 40px rgba(212, 175, 55, 0.2);
+  width: min(85vh, 750px);
+  height: min(85vh, 750px);
+  position: relative;
+}
+
+/* Center area */
+.center {
+  grid-column: 2 / 11;
+  grid-row: 2 / 11;
+  background: linear-gradient(135deg, var(--bg-primary), var(--bg-secondary));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.centerLogo {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  color: var(--gold-primary);
+  text-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+  letter-spacing: 0.15em;
+  z-index: 1;
+}
+
+.centerSubtext {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  margin-top: var(--space-sm);
+}
+
+.centerDecor {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background:
+    radial-gradient(circle at 30% 30%, rgba(212, 175, 55, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 70% 70%, rgba(212, 175, 55, 0.05) 0%, transparent 50%);
+  animation: rotateDecor 60s linear infinite;
+}
+
+@keyframes rotateDecor {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Positioning for spaces */
+/* Bottom row (GO to Jail) */
+.space0 { grid-column: 11; grid-row: 11; }
+.space1 { grid-column: 10; grid-row: 11; }
+.space2 { grid-column: 9; grid-row: 11; }
+.space3 { grid-column: 8; grid-row: 11; }
+.space4 { grid-column: 7; grid-row: 11; }
+.space5 { grid-column: 6; grid-row: 11; }
+.space6 { grid-column: 5; grid-row: 11; }
+.space7 { grid-column: 4; grid-row: 11; }
+.space8 { grid-column: 3; grid-row: 11; }
+.space9 { grid-column: 2; grid-row: 11; }
+
+/* Left side (Jail to Free Parking) */
+.space10 { grid-column: 1; grid-row: 11; }
+.space11 { grid-column: 1; grid-row: 10; }
+.space12 { grid-column: 1; grid-row: 9; }
+.space13 { grid-column: 1; grid-row: 8; }
+.space14 { grid-column: 1; grid-row: 7; }
+.space15 { grid-column: 1; grid-row: 6; }
+.space16 { grid-column: 1; grid-row: 5; }
+.space17 { grid-column: 1; grid-row: 4; }
+.space18 { grid-column: 1; grid-row: 3; }
+.space19 { grid-column: 1; grid-row: 2; }
+
+/* Top row (Free Parking to Go To Jail) */
+.space20 { grid-column: 1; grid-row: 1; }
+.space21 { grid-column: 2; grid-row: 1; }
+.space22 { grid-column: 3; grid-row: 1; }
+.space23 { grid-column: 4; grid-row: 1; }
+.space24 { grid-column: 5; grid-row: 1; }
+.space25 { grid-column: 6; grid-row: 1; }
+.space26 { grid-column: 7; grid-row: 1; }
+.space27 { grid-column: 8; grid-row: 1; }
+.space28 { grid-column: 9; grid-row: 1; }
+.space29 { grid-column: 10; grid-row: 1; }
+
+/* Right side (Go To Jail to GO) */
+.space30 { grid-column: 11; grid-row: 1; }
+.space31 { grid-column: 11; grid-row: 2; }
+.space32 { grid-column: 11; grid-row: 3; }
+.space33 { grid-column: 11; grid-row: 4; }
+.space34 { grid-column: 11; grid-row: 5; }
+.space35 { grid-column: 11; grid-row: 6; }
+.space36 { grid-column: 11; grid-row: 7; }
+.space37 { grid-column: 11; grid-row: 8; }
+.space38 { grid-column: 11; grid-row: 9; }
+.space39 { grid-column: 11; grid-row: 10; }

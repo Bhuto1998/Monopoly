@@ -1,0 +1,88 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.colorBanner {
+  height: 40px;
+  border-radius: var(--radius-md);
+  margin: calc(var(--space-lg) * -1);
+  margin-bottom: 0;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gold-primary);
+  text-align: center;
+}
+
+.ownerBadge {
+  padding: var(--space-sm) var(--space-md);
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+  border-left: 4px solid;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.mortgagedBadge {
+  padding: var(--space-sm) var(--space-md);
+  background: rgba(231, 76, 60, 0.2);
+  border-radius: var(--radius-md);
+  color: var(--danger);
+  font-weight: 600;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.buildingBadge {
+  padding: var(--space-sm) var(--space-md);
+  background: rgba(46, 204, 113, 0.2);
+  border-radius: var(--radius-md);
+  color: var(--success);
+  font-weight: 500;
+  text-align: center;
+}
+
+.monopolyBadge {
+  padding: var(--space-xs) var(--space-sm);
+  background: rgba(212, 175, 55, 0.2);
+  border-radius: var(--radius-sm);
+  color: var(--gold-primary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.rentTable {
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+
+.rentRow {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-xs) 0;
+  font-size: 0.9rem;
+}
+
+.rentRow span:first-child {
+  color: var(--text-secondary);
+}
+
+.rentRow span:last-child {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.divider {
+  height: 1px;
+  background: var(--glass-border);
+  margin: var(--space-sm) 0;
+}
